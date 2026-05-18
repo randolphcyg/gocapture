@@ -1,0 +1,19 @@
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+.kiro/
+
+# Native build outputs
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Go build / test outputs
+bin/
+coverage.out
+*.coverprofile
+*.test
